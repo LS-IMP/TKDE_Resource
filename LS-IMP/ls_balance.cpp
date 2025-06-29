@@ -972,7 +972,7 @@ namespace solver
                 // cout << "stop!" << endl;
                 break;
             }
-            if (_non_improve_step > 50000) 
+            if (_non_improve_step > 100000) 
             {
                 if (parallel_solver != nullptr)
                 {
