@@ -1,0 +1,8 @@
+- `a-median-left` — Median on the left only
+- `b-median-right` — Median on the right only
+- `c-random-variables` — Random variables, median
+- `d-random-quantiles` — Score-based selection, random quantiles
+- `e-random-both` — Random variables, random quantiles
+- `f-disjoint-regions` — Single-variable disjoint partitioning
+- `g-independent-multistart` — Independent multi-start
+- `h-independent-portfolio` — Independent portfolio
